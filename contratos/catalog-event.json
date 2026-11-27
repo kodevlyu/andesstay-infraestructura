@@ -1,0 +1,9 @@
+{
+  "eventId": "550e8400-e29b-41d4-a716-446655440001",
+  "eventType": "PROPERTY_CREATED",
+  "aggregateId": "PROP-001",
+  "propertyId": "PROP-001",
+  "timestamp": "2026-11-27T18:00:00Z",
+  "name": "Cabana AndesStay",
+  "available": true
+}

@@ -1,0 +1,49 @@
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Credenciales y secretos
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+credentials.json
+secrets/
+.aws/
+
+# Base de datos
+*.dump
+*.backup
+*.bak
+database/backups/
+
+# Datos locales
+data/
+volumes/
+kafka-data/
+zookeeper-data/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Archivos temporales
+*.tmp
+*.swp
+*.zip
+.DS_Store
+Thumbs.db
+
+# Dependencias
+node_modules/
+target/
+build/
+dist/
